@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文本文件分享工具</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>文本分享工具（24小时自动过期）</h1>
+
+        <!-- 查询 -->
+        <div class="box">
+            <h2>🔍 查询内容</h2>
+            <input type="text" id="pwd" placeholder="输入4位口令" maxlength="4">
+            <button onclick="doQuery()">查询</button>
+            <div id="result-query" class="result"></div>
+        </div>
+
+        <!-- 生成 -->
+        <div class="box">
+            <h2>📝 生成分享</h2>
+            <textarea id="content" placeholder="输入要分享的文字"></textarea>
+            <button onclick="doGenerate()">生成口令</button>
+            <div id="result-generate" class="result"></div>
+        </div>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>
